@@ -1,0 +1,97 @@
+{
+  "project": "StudyPilot",
+  "idea": "A web app that helps students track study sessions, manage tasks, and visualize weekly progress. Users can log study time per subject, set daily goals, and see streaks and charts on a personal dashboard.",
+  "demo_user": {
+    "email": "avery.student@example.com",
+    "role": "student"
+  },
+  "study_assets": [
+    {
+      "id": "notes-photosynthesis",
+      "title": "Photosynthesis Lecture Notes",
+      "type": "lecture_notes",
+      "status": "parsed",
+      "weak_topics": [
+        "Calvin cycle",
+        "light reactions"
+      ]
+    }
+  ],
+  "study_plan": [
+    {
+      "day": "Monday",
+      "task": "Review flashcards for light reactions",
+      "minutes": 25
+    },
+    {
+      "day": "Wednesday",
+      "task": "Take adaptive quiz on Calvin cycle",
+      "minutes": 20
+    },
+    {
+      "day": "Friday",
+      "task": "Upload new lecture notes and refresh plan",
+      "minutes": 30
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does chlorophyll absorb?",
+      "back": "Light energy for photosynthesis",
+      "due": "today"
+    },
+    {
+      "front": "Where does the Calvin cycle occur?",
+      "back": "The stroma of chloroplasts",
+      "due": "tomorrow"
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "Which stage fixes carbon dioxide?",
+      "answer": "Calvin cycle",
+      "difficulty": "medium"
+    }
+  ],
+  "progress": {
+    "readiness": 86,
+    "streak_days": 5,
+    "cards_due": 12
+  },
+  "features": [
+    "User authentication",
+    "dashboard with study stats",
+    "create/edit/delete tasks",
+    "study session timer",
+    "weekly progress charts",
+    "dark mode",
+    "Implement stage: database",
+    "Implement stage: backend"
+  ],
+  "user_flows": [
+    {
+      "step": "1",
+      "screen": "Study Workspace",
+      "action": "Sign in and upload lecture notes for parsing",
+      "api": "POST /api/files/upload"
+    },
+    {
+      "step": "2",
+      "screen": "Study Planner",
+      "action": "Generate a weekly plan from deadlines, weak topics, and uploaded notes",
+      "api": "POST /api/study-plan"
+    },
+    {
+      "step": "3",
+      "screen": "AI Review Studio",
+      "action": "Generate summaries, quizzes, and flashcards from the notes",
+      "api": "POST /api/quizzes"
+    },
+    {
+      "step": "4",
+      "screen": "Exam Prep Dashboard",
+      "action": "Review spaced repetition tasks, progress tracking, and personalized exam readiness",
+      "api": "GET /api/progress"
+    }
+  ]
+}
